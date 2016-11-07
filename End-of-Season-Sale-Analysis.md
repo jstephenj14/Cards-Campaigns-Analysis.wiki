@@ -4,7 +4,7 @@ The End Of Season Sale campaign essentially involved our client (a bank) tying u
 * _Persistors_- Customers inactive before the campaign who were activated during the campaign and persisted in their purchasing behavior post the campaign.
 * _Merchant-wise Performance_- Merchant wise metrics on spends, activity, average ticket size(ATS) etc.
 
-Code available here.
+Code available [here](https://github.com/jstephenj14/Cards-Campaigns-Analysis/blob/master/End%20of%20Season%20Sale.sas).
 
 #Results#
 
