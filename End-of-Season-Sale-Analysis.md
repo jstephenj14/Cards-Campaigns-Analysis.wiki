@@ -13,6 +13,9 @@ Code available here.
 ##Persistors##
 ![](https://s13.postimg.org/3yt9ncqc7/EOSS_2.png)
 ![](https://s13.postimg.org/uxx4iict3/EOSS_4.png)
+##Merchant-wise Performance
+![](https://s11.postimg.org/l3ymzsa1v/EOSS_3.png)
+![](https://s11.postimg.org/tni0xjieb/EOSS_5.png)
 
 
 
