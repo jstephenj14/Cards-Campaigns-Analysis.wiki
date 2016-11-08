@@ -5,6 +5,7 @@ Our client had run a campaign that aimed to cross-sell its new mobile applicatio
 ![](https://s21.postimg.org/qpfq2qzjb/CC_Mapp_0.png)
 
 Code available [here](https://github.com/jstephenj14/Cards-Campaigns-Analysis/blob/master/CC%20Mobile%20App%20Campaign.sas).
+
 This analysis' main aim was to find certain segments of the population that performed better than others.
 In this regard, the customer base was viewed from the following angles:
 
