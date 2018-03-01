@@ -1,4 +1,4 @@
-#Campaign Design#
+# Campaign Design#
 
 Our client had run a campaign that aimed to cross-sell its new mobile application to its credit card customers. A convert was defined as a customer who registered for the mobile app service within thirty days of being contacted by the bank. Comparisons between test and control were done as below:
 
