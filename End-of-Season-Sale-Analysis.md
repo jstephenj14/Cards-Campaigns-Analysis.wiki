@@ -9,13 +9,13 @@ Code available [here](https://github.com/jstephenj14/Cards-Campaigns-Analysis/bl
 # Results #
 
 ## Pre/During Campaign Behavior ##
-<a href="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f"><img src="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f" style="width: 500px; max-width: 100%; height: auto" title="WOE Table" /></a>
+<a href="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f"><img src="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f" style="width: 500px; max-width: 100%; height: auto" title="Pre/During" /></a>
 ## Persistors ##
-![](https://s13.postimg.org/3yt9ncqc7/EOSS_2.png)
-![](https://s13.postimg.org/uxx4iict3/EOSS_4.png)
+<a href="https://drive.google.com/uc?export=view&id=1wfIPMkkhXiVm5l4Xi-jGtwfCX2ZGqYYr"><img src="https://drive.google.com/uc?export=view&id=1wfIPMkkhXiVm5l4Xi-jGtwfCX2ZGqYYr" style="width: 500px; max-width: 100%; height: auto" title="Pre/During" /></a>
+<a href="https://drive.google.com/uc?export=view&id=17jwkhzgZ6ouWd197dshBHgT6tjVMoyLB"><img src="https://drive.google.com/uc?export=view&id=17jwkhzgZ6ouWd197dshBHgT6tjVMoyLB" style="width: 500px; max-width: 100%; height: auto" title="Pre/During" /></a>
 ## Merchant-wise Performance
-![](https://s11.postimg.org/l3ymzsa1v/EOSS_3.png)
-![](https://s11.postimg.org/tni0xjieb/EOSS_5.png)
+<a href="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f"><img src="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f" style="width: 500px; max-width: 100%; height: auto" title="Pre/During" /></a>
+<a href="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f"><img src="https://drive.google.com/uc?export=view&id=1BuFN41yc1Nhi_cSLWVmAqSBROHDjGQ6f" style="width: 500px; max-width: 100%; height: auto" title="Pre/During" /></a>
 
 
 
