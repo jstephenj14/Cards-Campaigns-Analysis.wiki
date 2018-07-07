@@ -4,6 +4,3 @@ The E-Statement Opt-Out campaign's main aim was to gradually wean customers of p
 In addition to activity differences between test and control groups, our client wanted an overview of how spends behavior of targeted customers were affected by the campaign. Risk metrics like <30 and +30 days delinquency were also calculated to provide an overall picture of customer behavior with respect to this particular campaign.
 
 Code available [here](https://github.com/jstephenj14/Cards-Campaigns-Analysis/blob/master/E%20Statement%20Opt%20Out%20Final.sas).
-
-# Results
-![](https://s17.postimg.org/9vzk97t2n/E_Statement_Opt_Out.png)
